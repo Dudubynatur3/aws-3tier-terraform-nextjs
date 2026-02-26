@@ -5,6 +5,7 @@
 .terraform.tfstate.lock.info
 *.tfvars
 *.tfvars.json
+*.terraform.lock.hcl
 # Node/Next.js
 node_modules/
 .next/
